@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ITDCA-Project-Werner-Q3/1.0.0": {
+        "runtime": {
+          "ITDCA-Project-Werner-Q3.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ITDCA-Project-Werner-Q3/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
